@@ -1,105 +1,72 @@
-<div align="center">
-  
-# 👨‍💻 Hawzhin | Full Stack Developer
-
-[![](https://img.shields.io/badge/-Web%20Developer-FF6C37?style=for-the-badge)](https://github.com/Hawzhin01)
-[![](https://img.shields.io/badge/-Kurdistan,%20Iraq-4CAF50?style=for-the-badge)](https://github.com/Hawzhin01)
-[![Profile Views](https://komarev.com/ghpvc/?username=Hawzhin01&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/Hawzhin01)
-[![GitHub followers](https://img.shields.io/github/followers/Hawzhin01?label=Followers&style=social)](https://github.com/Hawzhin01?tab=followers)
-
-<p align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="750" />
-
-
-
-
-
-
+<p>
+  <img src="banner.svg" width="100%" alt="Hawzhin Hiwa, full-stack developer. هاوژین هیوا، گەشەپێدەری فوڵ ستاک">
 </p>
 
-</div>
+I build business systems and web applications with Laravel and Livewire, and AI-powered applications with Python and FastAPI. I'm based in Kurdistan, Iraq, and I design for Kurdish, Arabic and English, so right-to-left layouts are planned from the first screen.
 
-## 🌟 About Me
+<p dir="rtl">سیستەم و وێب ئەپڵیکەیشن دروست دەکەم بە زمانەکانی کوردی، عەرەبی و ئینگلیزی.</p>
 
-> Passionate Full Stack Developer crafting digital experiences from Kurdistan, Iraq 🌍
+<p>
+  <a href="https://hawzhin.vercel.app/"><img src="link-portfolio.svg" height="42" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/hawzhin-hiwa-84a202288"><img src="link-linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="mailto:hawzhinhiwa35@gmail.com"><img src="link-email.svg" height="42" alt="Email"></a>
+  <a href="https://wa.me/9647725333597"><img src="link-whatsapp.svg" height="42" alt="WhatsApp"></a>
+</p>
 
-- 🚀 Currently mastering **advanced web development techniques**
-- 🤝 Open to collaborate on **innovative open-source projects**
-- 🎯 Specialized in **Laravel ecosystem & modern web technologies**
-- ♟️ Chess enthusiast & puzzle solver in free time
-- 💡 Always learning, always growing
+## Selected work
 
-## 🛠️ Tech Arsenal
+**Live sites**
 
-<div align="center">
+- [**Nejoum Sulaimani**](https://nejoumsulaimani.com/): a platform for importing vehicles from the USA and UAE, with auction bidding and international logistics. *Laravel, Tailwind CSS, MySQL*
+- [**Tesco Europe Market**](https://www.tescomarket.com/): an e-commerce web app. *Laravel, Livewire, Alpine.js, WireUI, MySQL*
+- [**Stationery store**](https://yiwubarah.com/): a website for stationery products. *Laravel, Livewire, Flowbite, MySQL*
 
-### 🎨 Frontend Craftsman
-<div>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Alpine.js-8BC0D0?style=for-the-badge&logo=alpine.js&logoColor=black" />
-  <img src="https://img.shields.io/badge/Flowbite-1A56DB?style=for-the-badge&logo=flowbite&logoColor=white" />
-</div>
+**Business systems**
 
-### ⚙️ Backend Wizard
-<div>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" />
-  <img src="https://img.shields.io/badge/FilamentPHP-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/WireUI-4E56A6?style=for-the-badge&logo=livewire&logoColor=white" />
-</div>
+- **Barber system:** salon operations with a dashboard and financial analytics. *Laravel, Livewire, MySQL*
+- **Pharmacy system:** inventory tracking and sales management. *Laravel, Livewire*
+- **Civil engineering system:** engineering project management with a dashboard and analytics. *Laravel, Livewire, Alpine.js, MySQL*
+- **Real estate API:** a REST API for property management and search. *Laravel, MySQL*
 
-### 🔧 Development Tools
-<div>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</div>
+More projects are on [my portfolio](https://hawzhin.vercel.app/#projects).
 
-### 💻 Programming Languages
-<div>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-</div>
+## Stack
 
-### 🎨 Design Tools
-<div>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobe-xd&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white" />
-</div>
+<p>
+  <strong>Backend</strong><br>
+  <img src="stack-php.svg" height="36" alt="PHP">
+  <img src="stack-laravel.svg" height="36" alt="Laravel">
+  <img src="stack-livewire.svg" height="36" alt="Livewire">
+  <img src="stack-filament.svg" height="36" alt="Filament">
+  <img src="stack-mysql.svg" height="36" alt="MySQL">
+</p>
 
-</div>
+<p>
+  <strong>AI and APIs</strong><br>
+  <img src="stack-python.svg" height="36" alt="Python">
+  <img src="stack-fastapi.svg" height="36" alt="FastAPI">
+  <img src="stack-huggingface.svg" height="36" alt="Hugging Face">
+</p>
 
-## 📈 GitHub Analytics
+<p>
+  <strong>Frontend</strong><br>
+  <img src="stack-javascript.svg" height="36" alt="JavaScript">
+  <img src="stack-alpinedotjs.svg" height="36" alt="Alpine.js">
+  <img src="stack-tailwindcss.svg" height="36" alt="Tailwind CSS">
+  <img src="stack-html5.svg" height="36" alt="HTML5">
+  <img src="stack-css.svg" height="36" alt="CSS">
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hawzhin01&show_icons=true&theme=radical" alt="GitHub Stats" />
-</div>
+<p>
+  <strong>Tools</strong><br>
+  <img src="stack-git.svg" height="36" alt="Git">
+  <img src="stack-github.svg" height="36" alt="GitHub">
+  <img src="stack-postman.svg" height="36" alt="Postman">
+  <img src="stack-figma.svg" height="36" alt="Figma">
+</p>
 
-## 🤝 Let's Build Something Amazing Together!
+I have also worked with Java, C#, Bootstrap, Flowbite, WireUI, Adobe XD, Photoshop and Premiere Pro.
 
-<div align="center">
+## Work with me
 
-[![Gmail](https://img.shields.io/badge/Gmail-hawzhinhiwa35%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hawzhinhiwa35@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-h4wzhin__hiw4-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/h4wzhin_hiw4/)
-[![Facebook](https://img.shields.io/badge/Facebook-Hawzhin%20Hiwa-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/hawzhin.hiwa.376)
-[![Telegram](https://img.shields.io/badge/Telegram-Message%20Me-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+9647725333597)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/9647725333597)
-
-</div>
-
----
-
-<div align="center">
-  
-*"The best error message is the one that never shows up." – Thomas Fuchs*
-
-</div>
+I'm open to collaborating on open-source projects and to hearing about new software ideas. [Email](mailto:hawzhinhiwa35@gmail.com) is the best way to reach me. Away from the keyboard, I play chess.
